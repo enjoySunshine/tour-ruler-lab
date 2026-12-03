@@ -18,10 +18,10 @@
     "typescript": "^7.0.2"
   },
   "scripts": {
-    "test": "node --test test/test.js",
+    "test": "node --test test/test.js test/tour-ruler-test.js",
     "build": "rollup index.js -o cheap-ruler.js -n CheapRuler -f umd",
     "prepublishOnly": "npm test && npm run build",
-    "cov": "node --test --experimental-test-coverage test/test.js"
+    "cov": "node --test --experimental-test-coverage test/test.js test/tour-ruler-test.js"
   },
   "files": [
     "index.js",
